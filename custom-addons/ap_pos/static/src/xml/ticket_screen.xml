@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <templates id="template" xml:space="preserve">
-    <t t-name="chickin_pos.TicketScreen" t-inherit="point_of_sale.TicketScreen" t-inherit-mode="extension">
+    <t t-name="ap_pos.TicketScreen" t-inherit="point_of_sale.TicketScreen" t-inherit-mode="extension">
         <xpath expr="//div[hasclass('control-buttons')]/button[last()]" position="after">
             <button
                 class="set-max-qty-button control-button btn btn-light btn-lg lh-lg flex-grow-1 flex-shrink-1"

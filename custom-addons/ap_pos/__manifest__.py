@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
 {
-    'name': "POS Refund",
+    'name': "POS",
 
-    'summary': "POS Refund",
+    'summary': "Module POS",
 
 
     'author': "Avi Pravianti",
@@ -24,9 +24,9 @@
     ],
     'assets': {
         'point_of_sale._assets_pos': [
-            'ap_pos_refund/static/src/js/ticket_screen.js',
+            'ap_pos/static/src/js/ticket_screen.js',
 
-            'ap_pos_refund/static/src/xml/ticket_screen.xml'
+            'ap_pos/static/src/xml/ticket_screen.xml',
         ],
     },
     # only loaded in demonstration mode
